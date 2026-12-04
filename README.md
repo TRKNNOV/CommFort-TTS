@@ -42,7 +42,8 @@
 
 | Вкладка «Основные» | Вкладка «Персональные голоса» | Вкладка «О программе» |
 | :---: | :---: | :---: |
-| <img width="382" height="847" alt="tab1" src="https://github.com/user-attachments/assets/2aeb6afb-5ee7-490d-814c-b58a0143c9c5" /> | <img width="382" height="847" alt="tab2" src="https://github.com/user-attachments/assets/8c80eaec-ce5b-4fa7-ad42-7cec2e54059c" /> | <img width="382" height="847" alt="tab3" src="https://github.com/user-attachments/assets/0271ceb5-cce9-492a-8de7-3f016118c0c0" /> |
+| <img src="docs/tab1.png" width="260" alt="Вкладка «Основные»" /> | <img src="docs/tab2.png" width="260" alt="Вкладка «Персональные голоса»" /> | <img src="docs/tab3.png" width="260" alt="Вкладка «О программе»" /> |
+
 
 ---
 
